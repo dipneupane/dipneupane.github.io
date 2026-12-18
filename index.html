@@ -1,248 +1,410 @@
-<html>
-  <head>
-    <title>Dipendra Neupane - Online Resume</title>
-    <meta  name="keywords"   
-    content="Software Developer from Kathmandu, Nepal with around 7 years of experience working at web based
-    software products for different remote clients as a freelance developer.">
-    <link rel='icon' href='image/favicon.png' type='image/x-icon'/ >
-    <link href="src/styles.css" rel="stylesheet" type="text/css" />
-    <link
-      href="https://fonts.googleapis.com/css?family=Lato:300,300italic,400,400italic"
-      rel="stylesheet"
-      type="text/css"
-    />
-    <link href="https://weloveiconfonts.com/api/?family=entypo|fontawesome" rel="stylesheet"
-    type="text/css">
-  </head>
-  <body>
-    <!-- MAIN CONTAINER -->
-    <div id="main_container">
-      <!-- HEADER -->
-      <div id="header">
-        <!-- LOGOTYPE/NAME -->
-        <div class="header_logotype_container">
-          <h1 class="logotype_name">Dipendra <span class="purple">Neupane</span></h1>
-          <h2 class="logotype_occupation">Software Developer</h2>
-        </div>
-        <!-- MAIN MENU -->
-        <div class="header_menu_container">
-          <div class="clear"></div>
-          <ul class="header_menu horizontal_list">
-            <li>
-              <a href="#profile" class="no_border purple" href="#">Profile</a>
-            </li>
-            <li><a href="#skills">Skills</a></li>
-            <li><a href="#experience">Work Experience</a></li>
-            <!-- <li><a href="#projects">Featured Projects</a></li>
-            <li><a href="#awards">Awards</a></li> -->
-          </ul>
-        </div>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Dipendra Neupane · Lead / Senior Software Engineer &amp; Personal Trainer</title>
+  <meta name="description" content="Dipendra Neupane: Lead / Senior Software Engineer in Kathmandu with 10+ years in C#, ASP.NET Core and AWS. Founder of the Flat&amp;Strong fitness platform and a FISAF-certified personal trainer." />
+  <meta name="author" content="Dipendra Neupane" />
+  <meta name="theme-color" content="#fafaf9" />
+
+  <meta property="og:type" content="profile" />
+  <meta property="og:title" content="Dipendra Neupane · Technology &amp; Fitness" />
+  <meta property="og:description" content="Lead / Senior Software Engineer (C#, .NET, AWS), founder of Flat&amp;Strong, FISAF-certified personal trainer." />
+  <meta property="og:url" content="https://dipneupane.github.io/" />
+  <meta property="og:image" content="https://dipneupane.github.io/image/profile.jpg" />
+  <meta name="twitter:card" content="summary" />
+
+  <link rel="icon" href="image/favicon.png" type="image/png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600;700&family=Geist+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <link href="src/styles.css?v=13" rel="stylesheet" />
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Dipendra Neupane",
+    "jobTitle": ["Lead Software Engineer", "Personal Trainer"],
+    "worksFor": { "@type": "Organization", "name": "AeriTech LLC" },
+    "url": "https://dipneupane.github.io/",
+    "image": "https://dipneupane.github.io/image/profile.jpg",
+    "email": "mailto:neupanedip3@gmail.com",
+    "address": { "@type": "PostalAddress", "addressLocality": "Kathmandu", "addressCountry": "NP" },
+    "alumniOf": "Kuvempu University",
+    "hasCredential": { "@type": "EducationalOccupationalCredential", "name": "Instructor Certificate in Fitness Leader and Personal Trainer", "dateCreated": "2026-03-01", "identifier": "150-108-260301-0004", "recognizedBy": { "@type": "Organization", "name": "FISAF International" } },
+    "knowsAbout": ["C#", ".NET", "ASP.NET Core", "AWS", "PostgreSQL", "Microsoft SQL Server", "System design", "Distributed systems", "Personal training"],
+    "knowsLanguage": ["English", "Nepali", "Hindi"],
+    "sameAs": ["https://www.linkedin.com/in/dipneupane/", "https://github.com/dipneupane", "https://medium.com/@dipneupane"]
+  }
+  </script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <header class="nav">
+    <div class="wrap nav__inner">
+      <a href="#top" class="logo" aria-label="Dipendra Neupane, home">dipendra<span>.</span></a>
+      <nav class="switch" aria-label="Sections">
+        <a href="#tech" class="switch__item switch__item--tech"><i></i>Technology</a>
+        <a href="#fitness" class="switch__item switch__item--fit"><i></i>Fitness</a>
+      </nav>
+      <div class="nav__right">
+        <a class="nav__link" href="#writing">Writing</a>
+        <a class="nav__link" href="#contact">Contact</a>
+        <a class="btn btn--dark btn--sm" href="mailto:neupanedip3@gmail.com?subject=CV%20request&amp;body=Hi%20Dipendra%2C%0A%0ACould%20you%20please%20share%20your%20CV%3F%0A%0AName%3A%20%0ACompany%20%2F%20role%3A%20%0A%0AThanks!">Request CV</a>
       </div>
-      <!-- LEFT COL -->
-      <div id="left_col">
-        <div class="profile_frame">
-          <div class="profile_picture">
-            <img src="image/profile.jpg" alt="profile picture" />
-          </div>
-        </div>
-        <div class="hello_content">
-          <h2>Hello!</h2>
-          <p>
-            My name is Dipendra Neupane. I am a Software Developer currently based in
-            Kathmandu, Nepal.
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- HERO -->
+    <section class="hero" id="top">
+      <div class="wrap hero__grid">
+        <div class="hero__copy">
+          <p class="hero__hello">Hi, I'm Dipendra Neupane.</p>
+          <h1 class="hero__title">
+            I ship <span class="c-tech">products</span> end to end.<br />
+            And I coach <span class="c-fit">fitness</span>.
+          </h1>
+          <p class="hero__lead">
+            Lead / Senior Software Engineer with <span data-years>10</span>+ years taking products from idea to
+            production, both in full-time roles and with a fitness platform I built on the side. Also a
+            FISAF-certified personal trainer.
           </p>
+          <div class="hero__actions">
+            <a class="btn btn--dark" href="#contact">Get in touch</a>
+            <a class="btn btn--line" href="mailto:neupanedip3@gmail.com?subject=CV%20request&amp;body=Hi%20Dipendra%2C%0A%0ACould%20you%20please%20share%20your%20CV%3F%0A%0AName%3A%20%0ACompany%20%2F%20role%3A%20%0A%0AThanks!">Request my CV <span aria-hidden="true">→</span></a>
+          </div>
+          <p class="hero__note"><span class="live"></span> Kathmandu, Nepal · <time id="clock">--:--</time> local</p>
         </div>
-        <div class="contact_details_content">
-          <h2>Contact Details</h2>
-          <p class="purple">Phone:</p>
-          <p>+977-9840071757</p>
-          <p class="purple">Email:</p>
-          <p>neupanedip3@gmail.com</p>
-          <p class="purple">Adress:</p>
-          <p>Kathmandu, Nepal</p>
-        </div>
-        <a href="file/dipendra-neupane-resume.pdf" class="read_blog_button" target="blank">
-          <span class="cut1"></span>
-          <span class="cut2"></span>
-          <span class="content"
-            >Download Resume <span class="fontawesome-double-angle-down"></span
-          ></span>
-        </a>
 
-        <a href="https://medium.com/@dipneupane" class="read_blog_button" target="blank">
-          <span class="cut1"></span>
-          <span class="cut2"></span>
-          <span class="content"
-            >Read Blog <span class="fontawesome-double-angle-right"></span
-          ></span>
-        </a>
-
-
-        <div class="get_social_content">
-          <h2>Social Profiles</h2>
-          <ul class="social_icons horizontal_list">
-            <li>
-              <a class="github" target="blank" href="https://github.com/dipneupane"
-                ><span class="entypo-github-circled"></span
-                ><span class="invisible">Github</span></a
-              >
-            </li>
-            <li>
-              <a class="linkedin" target="blank" href="https://www.linkedin.com/in/dipneupane/"
-                ><span class="entypo-linkedin-circled"></span
-                ><span class="invisible">LinkedIn</span></a>
-            </li>
-          </ul>
+        <div class="hero__photo">
+          <img src="image/profile.jpg" alt="Dipendra Neupane" width="798" height="798" />
         </div>
       </div>
 
-      <div id="content_container">
-        <!-- START :: Profile  -->
-        <div id="profile">
-          <div class="block">
-            <h1>Profile</h1>
-            <blockquote class="profile_quote">
-              <p>
-                “Everything negative – pressure, challenges – is all an
-                opportunity for me to rise.”
-              </p>
-              <p>— Kobe Bryant</p>
-              <span class="entypo-quote"></span>
-            </blockquote>
-          </div>
-          <div class="block">
-            <h2>A few words about me</h2>
-            <p>
-              It's been around 7 years working as a passionate software
-              developer. Graduated from Kuvempu University, Karnataka, India and
-              has been professionally working with the software companies in
-              Nepal since 2015 intending to make people's life easy through
-              Technology.
-            </p>
+      <!-- TWO SIDES -->
+      <div class="wrap">
+        <div class="sides">
+          <a class="side side--tech" href="#tech">
+            <div class="side__top">
+              <span class="side__label">01 / Technology</span>
+              <span class="side__arrow" aria-hidden="true">↘</span>
+            </div>
+            <h2 class="side__word">Technology</h2>
+            <p class="side__role">Lead Software Engineer</p>
+            <ul class="side__stats">
+              <li><b>2015</b><span>in tech since</span></li>
+              <li><b>Lead</b><span>engineering teams</span></li>
+              <li><b>E2E</b><span>idea to production</span></li>
+            </ul>
+            <p class="side__code">Product engineering · System design · Cloud architecture · Team leadership</p>
+          </a>
 
-            <p>
-              I have worked with some of the best technologies around like C#,
-              Asp.Net Framework, Asp.Net Core, JavaScript, Angular, ReactJs,
-              MSSQL, Postgresql, Git etc. Always, looking forward to sharpen my
-              skills on technologies that promise to solve the people's problems
-              and challenge the developers at the same time.
-            </p>
+          <a class="side side--fit" href="#fitness">
+            <div class="side__top">
+              <span class="side__label">02 / Fitness</span>
+              <span class="side__arrow" aria-hidden="true">↘</span>
+            </div>
+            <h2 class="side__word">Fitness</h2>
+            <p class="side__role">Certified Personal Trainer &amp; Founder of Flat&amp;Strong</p>
+            <ul class="side__stats">
+              <li><b>FISAF</b><span>certified trainer</span></li>
+              <li><b>2026</b><span>platform launched</span></li>
+            </ul>
+            <p class="side__code">Personalised plans · Gyms · Trainers · AI coach</p>
+          </a>
+        </div>
+      </div>
+    </section>
 
-            <p>
-              The most challenging part for any software developer is
-              maintaining the gap between the skills that he/she is currently
-              working and technology growing rapidly on the tech market. I
-              maintain this gap with my Technology blog which encourages me to
-              do research on the current technology trend and write about them
-              in my spare time.
-            </p>
+    <!-- TECH -->
+    <section class="block" id="tech">
+      <div class="wrap">
+        <header class="block__head">
+          <span class="pill pill--tech">01 · Technology</span>
+          <h2>Software that holds up in production.</h2>
+          <p class="block__intro">
+            <span data-years>10</span>+ years building and running production systems in C#, ASP.NET Core and AWS.
+            Strong in system design, relational databases, performance tuning and production troubleshooting, and
+            currently focused on distributed systems and cloud architecture.
+          </p>
+        </header>
+
+        <!-- Key products -->
+        <h3 class="sub sub--first" id="products">Key products</h3>
+        <div class="products">
+        <article class="feature">
+          <div class="feature__head">
+            <div>
+              <p class="feature__kicker"><span class="feature__num">01</span> Full-time · AeriTech · 2023 – present · Launched</p>
+              <h3>EquipBid</h3>
+              <p class="feature__sub">A live online auction marketplace. I own payments, real-time and performance.</p>
+            </div>
+            <a class="btn btn--line btn--sm" href="https://www.equip-bid.com" target="_blank" rel="noopener">equip-bid.com ↗</a>
           </div>
-          <div class="horizontal_line">
-            <div class="line_left"></div>
-            <div class="left_circle"></div>
-            <div class="central_circle"></div>
-            <div class="right_circle"></div>
-            <div class="line_right"></div>
-          </div>
-          <div class="block">
-            <h2>Philosophy</h2>
-            <p>
-              I belive in ethic and moral not in imposed rules that you "have
-              to" do or follow.
-            </p>
-            <div class="philosophy_content">
-              <p>
-                I believe life is made from different shades of grey, not from
-                black and white. Furthermore, as a human being with rationality,
-                I think it is our duty to take care of the world and treat
-                others as one would like others to treat oneself. This way of
-                perceiving reality affects my beliefs and my way of behaving.
-                Summarizing on several points:
-              </p>
-              <ul>
-                <li>Pragmatic</li>
-                <li>Honest</li>
-                <li>Respectful</li>
-                <li>Open-minded</li>
-                <li>Coherent</li>
-              </ul>
-              <div class="clear"></div>
+          <ul class="wins">
+            <li>
+              <span class="wins__k">Modernisation</span>
+              <p>Migrated the legacy system to a new codebase on Clean Architecture with MediatR (CQRS) and Hangfire, then upgraded the whole solution to .NET 10.</p>
+            </li>
+            <li>
+              <span class="wins__k">Payments</span>
+              <p>Re-architected payments on Stripe Connect (onboarding, payments, transfers, refunds, webhooks), replacing Plaid, with idempotency keys to prevent duplicate charges.</p>
+            </li>
+            <li>
+              <span class="wins__k">Real-time</span>
+              <p>Replaced self-hosted SignalR with Ably for live bidding, chat and status notifications, using scoped token auth and health checks.</p>
+            </li>
+            <li>
+              <span class="wins__k">AI features</span>
+              <p>Integrated AWS Bedrock (Claude models) to write product details and suggest categories from item photos; built an AI background-removal API.</p>
+            </li>
+            <li>
+              <span class="wins__k">Performance</span>
+              <p>Led database and API tuning: new indexes, split stored procedures, fewer round trips, response caching. Load-tested concurrent bidding with JMeter.</p>
+            </li>
+            <li>
+              <span class="wins__k">Reliability</span>
+              <p>Added API rate limiting, Polly resilience policies, Sentry monitoring and AWS Secrets Manager. Integrated Avalara for automated sales tax.</p>
+            </li>
+          </ul>
+          <ul class="tags feature__tags"><li>.NET 10 / ASP.NET Core</li><li>EF Core</li><li>MediatR</li><li>Hangfire</li><li>SQL Server</li><li>AWS</li><li>Stripe Connect</li><li>Avalara</li><li>Ably</li><li>AWS Bedrock</li><li>Sentry</li><li>GitHub Actions</li></ul>
+        </article>
+
+        <article class="feature feature--fit">
+          <div class="feature__head">
+            <div>
+              <p class="feature__kicker"><span class="feature__num">02</span> Side project · Founder &amp; Engineer · Feb – Dec 2026 · Launched</p>
+              <h3>Flat&amp;Strong</h3>
+              <p class="feature__sub">A fitness technology platform that creates personalised workout plans and connects clients with gyms and trainers. Built end to end.</p>
+            </div>
+            <div class="feature__links">
+              <a class="btn btn--line btn--sm" href="https://flatandstrong.com" target="_blank" rel="noopener">flatandstrong.com ↗</a>
+              <a class="btn btn--line btn--sm" href="https://github.com/dipneupane/Fns-Web" target="_blank" rel="noopener">Architecture &amp; docs ↗</a>
             </div>
           </div>
-          <div class="horizontal_line">
-            <div class="line_left"></div>
-            <div class="left_circle"></div>
-            <div class="central_circle"></div>
-            <div class="right_circle"></div>
-            <div class="line_right"></div>
+          <ul class="wins">
+            <li>
+              <span class="wins__k">Backend &amp; AI</span>
+              <p>Clean Architecture .NET 8 API on PostgreSQL, with OpenAI plan generation plus a rule-based progression engine.</p>
+            </li>
+            <li>
+              <span class="wins__k">AI coach</span>
+              <p>Built Lakshya, an in-app AI coaching assistant that adjusts workouts and hands off to a human trainer.</p>
+            </li>
+            <li>
+              <span class="wins__k">Apps &amp; delivery</span>
+              <p>React Native (Expo) mobile app and Next.js dashboards; API deployed on AWS via GitHub Actions.</p>
+            </li>
+          </ul>
+          <ul class="tags feature__tags"><li>.NET 8</li><li>MediatR</li><li>EF Core</li><li>Dapper</li><li>PostgreSQL</li><li>OpenAI</li><li>React Native (Expo)</li><li>Next.js</li><li>AWS</li><li>Docker</li><li>NGINX</li><li>Sentry</li></ul>
+        </article>
+        </div>
+
+        <!-- Experience -->
+        <h3 class="sub">Experience</h3>
+        <ol class="jobs">
+          <li class="job job--now">
+            <div class="job__time"><span>Oct 2020 – Present</span><em class="job__len" data-start="2020-10"></em></div>
+            <div class="job__main">
+              <div class="job__head">
+                <h4>Lead Software Engineer</h4>
+                <span class="now">Current</span>
+              </div>
+              <p class="job__org"><a href="https://aeritech.com/" target="_blank" rel="noopener">AeriTech LLC</a> · Full-Stack Engineer → Technical Lead</p>
+              <p>Lead architecture, technical decisions, code reviews and delivery for the company's products while staying hands-on in code. Own the AWS infrastructure and GitHub Actions CI/CD.</p>
+              <ul class="tags"><li>C#</li><li>.NET 10 / ASP.NET Core</li><li>EF Core</li><li>MediatR</li><li>Hangfire</li><li>SQL Server</li><li>AWS</li><li>Stripe Connect</li><li>Avalara</li><li>Ably</li><li>AWS Bedrock</li><li>Sentry</li><li>GitHub Actions</li></ul>
+            </div>
+          </li>
+
+          <li class="job">
+            <div class="job__time"><span>May 2018 – Oct 2020</span><em class="job__len" data-start="2018-05" data-end="2020-10"></em></div>
+            <div class="job__main">
+              <div class="job__head"><h4>Senior Software Engineer / Team Lead</h4></div>
+              <p class="job__org"><a href="https://www.cloudyfox.io/" target="_blank" rel="noopener">CloudyFox Technology</a></p>
+              <p>Built features and backend architecture for sales-incentive and customer-loyalty platforms. Coordinated technical delivery across cross-functional teams, mentored junior developers and raised code quality through reviews.</p>
+              <ul class="tags"><li>C#</li><li>ASP.NET Core</li><li>AngularJS</li><li>SQL Server</li><li>Git</li></ul>
+            </div>
+          </li>
+
+          <li class="job">
+            <div class="job__time"><span>Mar 2016 – May 2018</span><em class="job__len" data-start="2016-03" data-end="2018-05"></em></div>
+            <div class="job__main">
+              <div class="job__head"><h4>Software Engineer</h4></div>
+              <p class="job__org">Shangrila Microsystems</p>
+              <p>Developed database-driven enterprise applications in C# and the ASP.NET Framework, working closely with senior developers and designers.</p>
+              <ul class="tags"><li>C#</li><li>ASP.NET Framework</li><li>ExtJS</li><li>PostgreSQL</li><li>Git</li></ul>
+            </div>
+          </li>
+        </ol>
+
+        <!-- Skills -->
+        <h3 class="sub">Technical skills</h3>
+        <dl class="skills">
+          <div><dt>Backend</dt><dd><ul class="tags"><li>C#</li><li>.NET</li><li>ASP.NET Core</li><li>ASP.NET MVC</li><li>Web API</li><li>Entity Framework Core</li><li>REST API design</li><li>SignalR</li><li>Ably</li><li>MediatR (CQRS)</li><li>Hangfire</li><li>Async programming</li><li>Background processing</li><li>Integration patterns</li></ul></dd></div>
+          <div><dt>AWS Cloud</dt><dd><ul class="tags"><li>EC2</li><li>S3</li><li>RDS</li><li>CloudFront</li><li>IAM</li><li>Secrets Manager</li><li>CloudWatch</li><li>CloudFormation</li><li>CodeDeploy</li><li>Bedrock</li></ul></dd></div>
+          <div><dt>DevOps &amp; tooling</dt><dd><ul class="tags"><li>GitHub Actions</li><li>Docker</li><li>NGINX</li><li>IIS</li><li>Linux</li><li>Vercel</li><li>Sentry</li><li>JMeter</li><li>Postman</li></ul></dd></div>
+          <div><dt>Databases</dt><dd><ul class="tags"><li>PostgreSQL</li><li>Microsoft SQL Server</li><li>Relational design</li><li>Query optimisation</li><li>Performance troubleshooting</li></ul></dd></div>
+          <div><dt>Practice</dt><dd><ul class="tags"><li>System design</li><li>Backend architecture</li><li>Code reviews</li><li>Mentoring</li><li>Agile delivery</li><li>Git</li><li>Production troubleshooting</li><li>Technical documentation</li></ul></dd></div>
+        </dl>
+
+        <!-- Education + certifications -->
+        <div class="trio">
+          <div class="card">
+            <p class="card__k">Education · 2015</p>
+            <p class="card__t">B.Sc. Information Technology</p>
+            <p class="card__s">Kuvempu University, Karnataka, India · distance programme</p>
           </div>
-          <div class="last block">
-            <h2>Interests & Hobbies</h2>
-            <p>
-              I'm passionate about technology and human behavior, both determine
-              almost all my interests and hobbies:
-            </p>
-            <ul>
-              <li>Visiting new places</li>
-              <li>Meeting people</li>
-              <li>Having new experiences</li>
-              <li>Hiking and Biking</li>
-              <li>Web Developing</li>
+          <div class="card">
+            <p class="card__k">Certifications</p>
+            <ul class="certs">
+              <li><b>AWS Certified Developer – Associate (DVA-C03)</b><span>In progress</span></li>
+              <li><b>Complete Guide to AWS Software Deployment</b><span>LinkedIn Learning · May 2025</span></li>
+              <li><b>Agile Software Development: Clean Coding Practices</b><span>LinkedIn Learning</span></li>
+            </ul>
+          </div>
+          <div class="card">
+            <p class="card__k">Languages</p>
+            <ul class="certs">
+              <li><b>English</b><span>Professional</span></li>
+              <li><b>Nepali</b><span>Native</span></li>
+              <li><b>Hindi</b><span>Spoken</span></li>
             </ul>
           </div>
         </div>
-        <!-- END :: Profile  -->
-
-        <!-- START :: Skills  -->
-        <div id="skills">
-          <div class="last block">
-            <h1>Skills</h1>
-            <p>
-              Major Skills that I have used several times to create realtime projects.
-              <ul style="columns: 2;">
-                <li>Asp.Net Framework MVC/Web API (C#)</li>
-                <li>Asp.Net Core (C#)</li>
-                <li>JavaScript</li>
-                <li>ExtJs</li>
-                <li>AngularJs/Angular</li>
-                <li>ReactJs</li>
-                <li>RDBMS (MSSQL, PostgreSQL, MySQL)</li>
-                <li>Git</li>
-                <li>GitLab CI/CD</li>
-              </ul>
-            </p>
-
-            <p>
-              Other Skills that I am learning and passionate about.
-              <ul style="columns: 2;">
-                <li>Javascript in depth</li>
-                <li>NodeJs</li>
-              </ul>
-            </p>
-
-          </div>
-        </div>
-        <!-- END :: Skills  -->
-
-        <!-- START :: Experience  -->
-        <div id="experience">
-          <div class="last block">
-            <h1>Work Experience</h1>
-            <p>
-              So far, I have worked with 3 software companies as a full-time software developer 
-              in different roles to deliver many successful projects. Apart from that, I have 
-              also worked for more than 10 remote clients as a freelance software developer.
-              To know more about my work experience, you can check my 
-              <a href="https://www.linkedin.com/in/dipneupane/" style="cursor: pointer;" target="blank">linkedin profile</a> .
-            </p>
-          </div>
-        </div>
-        <!-- END :: Experience  -->
       </div>
-      <div class="clear"></div>
-      <!-- <div id="footer">
-        <p class="footer_name"></p>
-      </div> -->
+    </section>
+
+    <!-- WRITING (latest LinkedIn posts, copied in by hand: LinkedIn has no public feed) -->
+    <section class="block block--tint" id="writing">
+      <div class="wrap">
+        <header class="writing__head">
+          <div>
+            <span class="pill pill--tech">01 · Technology / Writing</span>
+            <h2>Notes from production.</h2>
+          </div>
+          <div class="writing__links">
+            <a class="btn btn--line btn--sm" href="https://www.linkedin.com/in/dipneupane/recent-activity/all/" target="_blank" rel="noopener">All posts on LinkedIn ↗</a>
+            <a class="btn btn--line btn--sm" href="https://medium.com/@dipneupane" target="_blank" rel="noopener">Medium ↗</a>
+          </div>
+        </header>
+
+        <ul class="posts">
+          <li>
+            <a class="post" href="https://www.linkedin.com/feed/update/urn:li:activity:7522595942538289152/" target="_blank" rel="noopener">
+              <div class="post__meta"><time datetime="2026-11-01">Nov 1, 2026</time><span>Concurrency</span></div>
+              <h3>Two users, one seat: how do you stop the double booking?</h3>
+              <p>Two requests check availability at the same moment and both win. Validation, transactions, locking or atomic updates: which one actually holds under load?</p>
+              <span class="post__cta">Read on LinkedIn ↗</span>
+            </a>
+          </li>
+          <li>
+            <a class="post" href="https://www.linkedin.com/feed/update/urn:li:activity:7522231195070443520/" target="_blank" rel="noopener">
+              <div class="post__meta"><time datetime="2026-10-31">Oct 31, 2026</time><span>Payments</span></div>
+              <h3>Your idempotency key may not be working as expected</h3>
+              <p>Five mistakes that slip into payment flows, from checking the key before saving it to treating a timeout as a failed payment.</p>
+              <span class="post__cta">Read on LinkedIn ↗</span>
+            </a>
+          </li>
+          <li>
+            <a class="post" href="https://www.linkedin.com/feed/update/urn:li:activity:7521037525407211520/" target="_blank" rel="noopener">
+              <div class="post__meta"><time datetime="2026-10-28">Oct 28, 2026</time><span>Databases</span></div>
+              <h3>Read Committed, Serializable or Snapshot?</h3>
+              <p>Comparing transaction isolation levels for the last-seat problem in a .NET API, and why isolation alone won't save you.</p>
+              <span class="post__cta">Read on LinkedIn ↗</span>
+            </a>
+          </li>
+          <li>
+            <a class="post" href="https://www.linkedin.com/feed/update/urn:li:activity:7520454358501814272/" target="_blank" rel="noopener">
+              <div class="post__meta"><time datetime="2026-10-26">Oct 26, 2026</time><span>Architecture</span></div>
+              <h3>From batch jobs to event-driven, on an auction platform</h3>
+              <p>Scheduled Hangfire jobs are simple and predictable, until latency and load catch up. Weighing the trade-offs and a hybrid plan.</p>
+              <span class="post__cta">Read on LinkedIn ↗</span>
+            </a>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- FITNESS -->
+    <section class="block block--dark" id="fitness">
+      <div class="wrap">
+        <header class="block__head">
+          <span class="pill pill--fit">02 · Fitness</span>
+          <h2>Certified trainer.<br />Founder of a fitness platform.</h2>
+          <p class="block__intro">
+            Away from the keyboard I'm an internationally certified FISAF personal trainer, and in 2026 I brought
+            both sides together by founding and shipping Flat&amp;Strong.
+          </p>
+        </header>
+
+        <div class="fit">
+          <div class="cert">
+            <div class="cert__top">
+              <span class="cert__badge">FISAF</span>
+              <span class="cert__intl">Instructor · International</span>
+            </div>
+            <p class="cert__kicker">Certificate in</p>
+            <p class="cert__title">Fitness Leader &amp; Personal Trainer</p>
+            <p class="cert__name">Dipendra Neupane</p>
+            <dl class="cert__meta">
+              <div><dt>Issued</dt><dd><time datetime="2026-03-01">1 Mar 2026</time> · Czech Republic</dd></div>
+              <div><dt>Authorised by</dt><dd>FISAF International</dd></div>
+              <div><dt>Recognised by</dt><dd>FISAF Nepal</dd></div>
+              <div><dt>Reg. no.</dt><dd>150-108-260301-0004</dd></div>
+            </dl>
+            <a class="cert__view" href="image/fisaf-certificate.jpg" target="_blank" rel="noopener">View certificate ↗</a>
+          </div>
+
+          <article class="project">
+            <div class="project__top">
+              <span class="project__tag">Side project · Founder &amp; Engineer · Feb – Dec 2026 · Launched</span>
+              <span class="project__meet">Where tech meets fitness</span>
+            </div>
+            <h3>Flat&amp;Strong</h3>
+            <p class="project__lead">A fitness technology platform that creates personalised workout plans and connects clients with gyms and trainers.</p>
+            <ul class="project__list">
+              <li>Personalised workout plans that progress with you.</li>
+              <li>Lakshya, an in-app AI coach that adjusts workouts and hands off to a human trainer.</li>
+              <li>Connects clients with gyms and trainers.</li>
+            </ul>
+            <div class="project__links">
+              <a class="btn btn--fit btn--sm" href="https://flatandstrong.com" target="_blank" rel="noopener">flatandstrong.com ↗</a>
+              <a class="btn btn--ghost-dark btn--sm" href="#products">How it's built ↑</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section class="block contact" id="contact">
+      <div class="wrap">
+        <span class="pill">Contact</span>
+        <h2 class="contact__title">Let's talk products,<br />or training.</h2>
+        <a class="contact__mail" href="mailto:neupanedip3@gmail.com">neupanedip3@gmail.com <span aria-hidden="true">→</span></a>
+        <ul class="contact__row">
+          <li><a href="tel:+9779840071757">+977 984 007 1757</a></li>
+          <li><a href="https://www.linkedin.com/in/dipneupane/" target="_blank" rel="noopener">LinkedIn ↗</a></li>
+          <li><a href="https://github.com/dipneupane" target="_blank" rel="noopener">GitHub ↗</a></li>
+          <li><a href="https://medium.com/@dipneupane" target="_blank" rel="noopener">Medium ↗</a></li>
+          <li><a href="mailto:neupanedip3@gmail.com?subject=CV%20request&amp;body=Hi%20Dipendra%2C%0A%0ACould%20you%20please%20share%20your%20CV%3F%0A%0AName%3A%20%0ACompany%20%2F%20role%3A%20%0A%0AThanks!">Request CV ↗</a></li>
+        </ul>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="wrap footer__inner">
+      <span>© <span id="year">2026</span> Dipendra Neupane</span>
+      <span>Kathmandu, Nepal</span>
+      <a href="#top">Back to top ↑</a>
     </div>
-  </body>
+  </footer>
+
+  <script src="src/main.js?v=7" defer></script>
+</body>
 </html>
