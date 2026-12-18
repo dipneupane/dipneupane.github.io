@@ -8,8 +8,9 @@
   --ink-2: #55555c;
   --ink-3: #8a8a91;
   --line: #e6e5e1;
-  --tech: #2b4cff;
-  --tech-soft: #e9edff;
+  --tech: #1d4ed8;         /* deep cobalt */
+  --tech-soft: #e8eefc;
+  --tech-on-dark: #93b4fd; /* lighter blue for text on the dark tile */
   --fit: #f8d225;          /* Flat&Strong brand primary */
   --fit-ink: #040609;      /* Flat&Strong text-on-primary */
   --fit-deep: #9a7b00;     /* darker yellow for small marks on light backgrounds */
@@ -173,6 +174,18 @@ strong { font-weight: 600; color: var(--ink); }
 .side__code { margin-top: 18px; font: 400 13px/1.5 var(--mono); opacity: .75; }
 .side__code span { color: var(--tech); opacity: 1; }
 
+/* At a glance (single full-width tech tile) */
+.sides:has(> :only-child) { grid-template-columns: 1fr; }
+.glance { min-height: 0; }
+.glance__stats {
+  display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px;
+  margin-top: 56px; padding-bottom: 22px;
+  border-bottom: 1px solid rgba(255, 255, 255, .18);
+}
+.glance__stats li { display: flex; flex-direction: column; gap: 6px; }
+.glance__stats b { font-size: clamp(2.6rem, 6vw, 5rem); font-weight: 600; line-height: .9; letter-spacing: -.06em; color: var(--tech-on-dark); }
+.glance__stats li > span { font-size: 14px; opacity: .7; }
+
 /* Blocks */
 .block { padding: 120px 0; }
 .block--tint { background: var(--tint); }
@@ -241,6 +254,7 @@ strong { font-weight: 600; color: var(--ink); }
 
 /* Fitness */
 .fit { display: grid; grid-template-columns: 1fr 1.25fr; gap: 16px; align-items: stretch; }
+.project { --ink-2: #a7a7ad; --line: #26262a; color: #f4f4f2; }
 .cert {
   display: flex; flex-direction: column;
   min-height: 360px; padding: 28px 30px;
@@ -426,6 +440,8 @@ strong { font-weight: 600; color: var(--ink); }
   .nav__right { display: none; }
   .hero { padding-top: 40px; }
   .sides { grid-template-columns: 1fr; margin-top: 40px; }
+  .glance__stats { grid-template-columns: repeat(3, auto); justify-content: space-between; margin-top: 36px; gap: 16px; }
+  .glance__stats b { font-size: 2.4rem; }
   .side { min-height: 340px; padding: 24px; }
   .block { padding: 84px 0; }
   .job { grid-template-columns: 1fr; gap: 10px; padding: 26px 0; }
@@ -437,6 +453,6 @@ strong { font-weight: 600; color: var(--ink); }
   .post { padding: 22px; }
 }
 @media (max-width: 400px) {
-  .switch__item { padding: 0 12px; }
+  .switch__item { padding: 0 10px; }
   .side__stats { gap: 20px; }
 }

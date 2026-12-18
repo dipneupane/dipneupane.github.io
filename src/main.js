@@ -33,22 +33,19 @@
   tick();
   setInterval(tick, 30000);
 
-  // Nav: border once scrolled, and highlight Tech / Fitness for the section in view.
+  // Nav: border once scrolled, and highlight the link for the section in view.
   var nav = document.querySelector(".nav");
-  var tech = document.querySelector(".switch__item--tech");
-  var fit = document.querySelector(".switch__item--fit");
-  var zones = [
-    [document.getElementById("tech"), document.getElementById("writing"), tech],
-    [document.getElementById("fitness"), document.getElementById("fitness"), fit]
-  ];
+  var zones = [].map.call(document.querySelectorAll(".switch__item"), function (a) {
+    return [document.querySelector(a.getAttribute("href")), a];
+  }).filter(function (z) { return z[0]; });
   var ticking = false;
   function update() {
     ticking = false;
     nav.classList.toggle("is-scrolled", window.scrollY > 8);
     var mid = window.innerHeight / 2;
     zones.forEach(function (z) {
-      var on = z[0].getBoundingClientRect().top <= mid && z[1].getBoundingClientRect().bottom > mid;
-      z[2].classList.toggle("is-active", on);
+      var r = z[0].getBoundingClientRect();
+      z[1].classList.toggle("is-active", r.top <= mid && r.bottom > mid);
     });
   }
   update();
